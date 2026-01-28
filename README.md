@@ -1,1 +1,1 @@
-Activity 2 : Build a simple CI - CD Pipeline
+Activity 2 : Build a simple CI-CD Pipeline
